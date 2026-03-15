@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translator Buddy - Premium Translator</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <img src="https://i.pinimg.com/originals/d5/3b/01/d53b014d86a6b6761bf649a0ed813c2b.png"
+                    alt="Translator Logo" class="app-logo">
+                <h1>Translator Buddy</h1>
+            </div>
+            <p class="subtitle">Uniting the world</p>
+        </header>
+
+        <main class="translator-wrapper">
+            <div class="translation-panels">
+                <!-- Source Panel -->
+                <div class="panel source-panel">
+                    <div class="panel-header">
+                        <select id="source-lang" class="lang-select">
+                            <!-- Populated via JS -->
+                        </select>
+                    </div>
+                    <textarea id="source-text" placeholder="Type text to translate..." spellcheck="false"></textarea>
+                    <div class="panel-footer">
+                        <span class="char-count" id="char-count">0/500</span>
+                        <div class="actions">
+                            <button class="icon-btn speech-btn" id="speech-source" title="Speak">
+                                <i class="fa-solid fa-volume-high"></i>
+                            </button>
+                            <button class="icon-btn copy-btn" id="copy-source" title="Copy Text">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Swap Button -->
+                <div class="swap-container">
+                    <button class="swap-btn" id="swap-langs" title="Swap Languages">
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                    </button>
+                </div>
+
+                <!-- Target Panel -->
+                <div class="panel target-panel">
+                    <div class="panel-header">
+                        <select id="target-lang" class="lang-select">
+                            <!-- Populated via JS -->
+                        </select>
+                    </div>
+                    <textarea id="target-text" placeholder="Translation will appear here..." spellcheck="false"
+                        readonly></textarea>
+                    <div class="panel-footer">
+                        <div class="actions">
+                            <button class="icon-btn speech-btn" id="speech-target" title="Speak">
+                                <i class="fa-solid fa-volume-high"></i>
+                            </button>
+                            <button class="icon-btn copy-btn" id="copy-target" title="Copy Text">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="control-panel">
+                <button class="translate-btn" id="translate-btn">
+                    <span>Translate</span>
+                </button>
+            </div>
+        </main>
+
+        <!-- Toast Notification Container -->
+        <div id="toast-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
